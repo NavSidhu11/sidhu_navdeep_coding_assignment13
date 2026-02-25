@@ -13,7 +13,7 @@ describe('Dropdown Component', () => {
 
   test('has grey background-color when disabled', () => {
     render(<Dropdown options={options} disabled={true} />);
-    expect(screen.getByRole('combobox')).toHaveStyleRule('background-color', '#e5e7eb');
+    expect(screen.getByRole('combobox')).toHaveStyleRule('background-color', '#e2e8f0');
   });
 
   test('is disabled when disabled prop is true', () => {

@@ -12,7 +12,7 @@ describe('RadioButton Component', () => {
 
   test('wrapper has grey background-color when disabled', () => {
     const { container } = render(<RadioButton label="Disabled" name="test" value="test" disabled={true} />);
-    expect(container.querySelector('label')).toHaveStyleRule('background-color', '#e5e7eb');
+    expect(container.querySelector('label')).toHaveStyleRule('background-color', '#e2e8f0');
   });
 
   test('input is disabled when disabled prop is true', () => {

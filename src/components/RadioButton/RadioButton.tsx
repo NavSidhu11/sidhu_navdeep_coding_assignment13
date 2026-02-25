@@ -3,24 +3,71 @@ import styled from 'styled-components';
 import { RadioButtonProps } from './RadioButton.types';
 
 const Wrapper = styled.label<{ disabled?: boolean; backgroundColor?: string }>`
-  display: inline-flex; align-items: center; gap: 0.5rem;
-  padding: 0.4rem 0.75rem; border-radius: 6px;
-  font-family: inherit; font-size: 1rem;
-  background-color: ${({ backgroundColor, disabled }) => disabled ? '#e5e7eb' : backgroundColor || 'transparent'};
-  color: ${({ disabled }) => (disabled ? '#9ca3af' : '#111827')};
-  cursor: ${({ disabled }) => (disabled ? 'not-allowed' : 'pointer')};
-  opacity: ${({ disabled }) => (disabled ? 0.7 : 1)};
-  transition: background-color 0.2s;
-  @media (max-width: 600px) { font-size: 0.9rem; }
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+
+  padding: 0.6rem 1rem;
+  border-radius: 30px;
+
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+
+  background-color: ${({ backgroundColor, disabled }) =>
+    disabled
+      ? '#e2e8f0'
+      : backgroundColor || '#f8fafc'};
+
+  color: ${({ disabled }) =>
+    disabled ? '#94a3b8' : '#0f172a'};
+
+  cursor: ${({ disabled }) =>
+    disabled ? 'not-allowed' : 'pointer'};
+
+  opacity: ${({ disabled }) =>
+    disabled ? 0.65 : 1};
+
+  box-shadow: ${({ disabled }) =>
+    disabled
+      ? 'none'
+      : '0 6px 18px rgba(99, 102, 241, 0.08)'};
+
+  transition: all 0.25s ease;
+
+  &:hover {
+    background-color: ${({ disabled }) =>
+      disabled ? '#e2e8f0' : '#eef2ff'};
+  }
+
+  @media (max-width: 600px) {
+    font-size: 0.9rem;
+  }
 `;
 
 const StyledInput = styled.input`
-  width: 1.1rem; height: 1.1rem; accent-color: #4f46e5; cursor: inherit;
+  width: 1.2rem;
+  height: 1.2rem;
+
+  accent-color: #6366f1;
+
+  cursor: inherit;
+`;
+
+const LabelText = styled.span<{ disabled?: boolean; color?: string }>`
+  color: ${({ disabled, color }) =>
+    disabled ? '#94a3b8' : color || '#0f172a'};
 `;
 
 const RadioButton: React.FC<RadioButtonProps> = ({
-  label = 'Option', name = 'radio', value = 'option',
-  checked = false, disabled = false, backgroundColor, color, onSelect,
+  label = 'Option',
+  name = 'radio',
+  value = 'option',
+  checked = false,
+  disabled = false,
+  backgroundColor,
+  color,
+  onSelect,
 }) => (
   <Wrapper disabled={disabled} backgroundColor={backgroundColor}>
     <StyledInput
@@ -29,10 +76,15 @@ const RadioButton: React.FC<RadioButtonProps> = ({
       value={value}
       checked={checked}
       disabled={disabled}
-      onChange={(e: React.ChangeEvent<HTMLInputElement>) => onSelect?.(e.target.value)}
+      onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
+        onSelect?.(e.target.value)
+      }
       readOnly={!onSelect}
     />
-    <span style={{ color: disabled ? '#9ca3af' : color || '#111827' }}>{label}</span>
+
+    <LabelText disabled={disabled} color={color}>
+      {label}
+    </LabelText>
   </Wrapper>
 );
 

@@ -12,7 +12,7 @@ describe('Card Component', () => {
 
   test('has grey background-color when disabled', () => {
     const { container } = render(<Card title="Disabled" disabled={true} />);
-    expect(container.firstChild).toHaveStyleRule('background-color', '#e5e7eb');
+    expect(container.firstChild).toHaveStyleRule('background', '#e2e8f0');
   });
 
   test('has not-allowed cursor when disabled', () => {

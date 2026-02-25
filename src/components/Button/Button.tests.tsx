@@ -11,7 +11,7 @@ describe('Button Component', () => {
 
   test('has grey background-color when disabled', () => {
     render(<Button label="Disabled" disabled={true} />);
-    expect(screen.getByText('Disabled')).toHaveStyleRule('background-color', '#a0a0a0');
+    expect(screen.getByText('Disabled')).toHaveStyleRule('background', '#cbd5e1');
   });
 
   test('has not-allowed cursor when disabled', () => {

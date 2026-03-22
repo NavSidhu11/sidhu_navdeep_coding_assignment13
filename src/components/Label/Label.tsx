@@ -11,17 +11,29 @@ const StyledLabel = styled.label<LabelProps>`
   border-radius: 4px;
   background-color: ${({ backgroundColor, disabled }) =>
     disabled ? '#d1d5db' : backgroundColor || 'transparent'};
-  color: ${({ color, disabled }) => (disabled ? '#9ca3af' : color || '#111827')};
+  color: ${({ color, disabled }) =>
+    disabled ? '#9ca3af' : color || '#111827'};
   cursor: ${({ disabled }) => (disabled ? 'not-allowed' : 'default')};
   opacity: ${({ disabled }) => (disabled ? 0.7 : 1)};
   transition: background-color 0.2s;
-  @media (max-width: 600px) { font-size: 0.9rem; }
+  @media (max-width: 600px) {
+    font-size: 0.9rem;
+  }
 `;
 
 const Label: React.FC<LabelProps> = ({
-  text = 'Label', backgroundColor, color, disabled = false, fontSize,
+  text = 'Label',
+  backgroundColor,
+  color,
+  disabled = false,
+  fontSize,
 }) => (
-  <StyledLabel backgroundColor={backgroundColor} color={color} disabled={disabled} fontSize={fontSize}>
+  <StyledLabel
+    backgroundColor={backgroundColor}
+    color={color}
+    disabled={disabled}
+    fontSize={fontSize}
+  >
     {text}
   </StyledLabel>
 );

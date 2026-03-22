@@ -1,5 +1,7 @@
-# UI Component Garden  
-## WEBD-3012: Assignment 12  
+# UI Component Garden
+
+## WEBD-3012: Assignment 12
+
 Navdeep Sidhu
 
 ---
@@ -16,16 +18,16 @@ The production build is containerized using Docker and served through Nginx on p
 
 ## Technologies Used
 
-- React 18  
-- TypeScript 5  
-- Vite 5  
-- Styled-Components  
-- Storybook 8  
-- Jest  
-- Testing Library  
-- jest-styled-components  
-- Docker  
-- Nginx  
+- React 18
+- TypeScript 5
+- Vite 5
+- Styled-Components
+- Storybook 8
+- Jest
+- Testing Library
+- jest-styled-components
+- Docker
+- Nginx
 
 ---
 
@@ -33,34 +35,35 @@ The production build is containerized using Docker and served through Nginx on p
 
 The following components are implemented:
 
-- Button  
-- Label  
-- Text  
-- Table  
-- TableHeader  
-- TableRow  
-- TableCell  
-- TableFooter  
-- Dropdown  
-- RadioButton  
-- Img  
-- HeroImage  
-- Card  
+- Button
+- Label
+- Text
+- Table
+- TableHeader
+- TableRow
+- TableCell
+- TableFooter
+- Dropdown
+- RadioButton
+- Img
+- HeroImage
+- Card
 
 Each component folder contains:
 
-- Component.tsx  
-- Component.types.ts  
-- Component.stories.tsx  
-- Component.tests.tsx  
-- index.ts  
+- Component.tsx
+- Component.types.ts
+- Component.stories.tsx
+- Component.tests.tsx
+- index.ts
 
 All components:
-- Use Styled-Components for styling  
-- Include a default and disabled state  
-- Visually change when disabled (greyed out + not-allowed cursor)  
-- Include at least two passing tests  
-- Are responsive across screen sizes  
+
+- Use Styled-Components for styling
+- Include a default and disabled state
+- Visually change when disabled (greyed out + not-allowed cursor)
+- Include at least two passing tests
+- Are responsive across screen sizes
 
 ---
 
@@ -100,8 +103,8 @@ Storybook allows you to modify component properties such as text, background col
 
 All components include automated tests to verify:
 
-1. The component renders correctly  
-2. The disabled state changes styling  
+1. The component renders correctly
+2. The disabled state changes styling
 
 Run tests using:
 
@@ -130,9 +133,11 @@ Vite outputs optimized static files into the `dist` folder.
 This project uses a multi-stage Docker build:
 
 Stage 1:
+
 - Builds the production version using Node
 
 Stage 2:
+
 - Serves optimized static files using Nginx
 
 ---
@@ -183,7 +188,7 @@ docker rm sidhu_navdeep_coding_assignment12
 ✔ Docker multi-stage build implemented  
 ✔ Hosted on localhost:8083  
 ✔ Container name follows assignment specification  
-✔ Working directory named sidhu_navdeep_ui_garden  
+✔ Working directory named sidhu_navdeep_ui_garden
 
 ---
 
@@ -191,4 +196,4 @@ docker rm sidhu_navdeep_coding_assignment12
 
 Navdeep Sidhu  
 Full Stack Web Development  
-Red River College Polytechnic  
+Red River College Polytechnic

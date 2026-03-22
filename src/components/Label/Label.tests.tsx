@@ -11,11 +11,17 @@ describe('Label Component', () => {
 
   test('has grey background-color when disabled', () => {
     render(<Label text="Disabled" disabled={true} />);
-    expect(screen.getByText('Disabled')).toHaveStyleRule('background-color', '#d1d5db');
+    expect(screen.getByText('Disabled')).toHaveStyleRule(
+      'background-color',
+      '#d1d5db',
+    );
   });
 
   test('has not-allowed cursor when disabled', () => {
     render(<Label text="Disabled" disabled={true} />);
-    expect(screen.getByText('Disabled')).toHaveStyleRule('cursor', 'not-allowed');
+    expect(screen.getByText('Disabled')).toHaveStyleRule(
+      'cursor',
+      'not-allowed',
+    );
   });
 });

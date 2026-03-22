@@ -11,11 +11,17 @@ describe('Button Component', () => {
 
   test('has grey background-color when disabled', () => {
     render(<Button label="Disabled" disabled={true} />);
-    expect(screen.getByText('Disabled')).toHaveStyleRule('background', '#cbd5e1');
+    expect(screen.getByText('Disabled')).toHaveStyleRule(
+      'background',
+      '#cbd5e1',
+    );
   });
 
   test('has not-allowed cursor when disabled', () => {
     render(<Button label="No Click" disabled={true} />);
-    expect(screen.getByText('No Click')).toHaveStyleRule('cursor', 'not-allowed');
+    expect(screen.getByText('No Click')).toHaveStyleRule(
+      'cursor',
+      'not-allowed',
+    );
   });
 });

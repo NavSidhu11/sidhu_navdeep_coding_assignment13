@@ -11,11 +11,17 @@ describe('Text Component', () => {
 
   test('has grey background-color when disabled', () => {
     render(<Text content="Disabled" disabled={true} />);
-    expect(screen.getByText('Disabled')).toHaveStyleRule('background-color', '#f3f4f6');
+    expect(screen.getByText('Disabled')).toHaveStyleRule(
+      'background-color',
+      '#f3f4f6',
+    );
   });
 
   test('has not-allowed cursor when disabled', () => {
     render(<Text content="Disabled" disabled={true} />);
-    expect(screen.getByText('Disabled')).toHaveStyleRule('cursor', 'not-allowed');
+    expect(screen.getByText('Disabled')).toHaveStyleRule(
+      'cursor',
+      'not-allowed',
+    );
   });
 });

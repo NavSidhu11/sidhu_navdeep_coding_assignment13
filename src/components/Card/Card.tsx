@@ -14,16 +14,14 @@ const Wrapper = styled.div<CardProps>`
     disabled
       ? '#e2e8f0'
       : backgroundColor
-      ? backgroundColor
-      : 'linear-gradient(180deg, #ffffff, #f8fafc)'};
+        ? backgroundColor
+        : 'linear-gradient(180deg, #ffffff, #f8fafc)'};
 
   color: ${({ color, disabled }) =>
     disabled ? '#94a3b8' : color || '#0f172a'};
 
   box-shadow: ${({ disabled }) =>
-    disabled
-      ? '0 4px 12px rgba(0,0,0,0.05)'
-      : '0 20px 40px rgba(0,0,0,0.08)'};
+    disabled ? '0 4px 12px rgba(0,0,0,0.05)' : '0 20px 40px rgba(0,0,0,0.08)'};
 
   cursor: ${({ disabled }) => (disabled ? 'not-allowed' : 'default')};
   opacity: ${({ disabled }) => (disabled ? 0.65 : 1)};
@@ -31,8 +29,7 @@ const Wrapper = styled.div<CardProps>`
   transition: all 0.3s ease;
 
   &:hover {
-    transform: ${({ disabled }) =>
-      disabled ? 'none' : 'translateY(-6px)'};
+    transform: ${({ disabled }) => (disabled ? 'none' : 'translateY(-6px)')};
     box-shadow: ${({ disabled }) =>
       disabled
         ? '0 4px 12px rgba(0,0,0,0.05)'
@@ -72,24 +69,19 @@ const Description = styled.p<{ disabled?: boolean }>`
   margin: 0;
   font-size: 1rem;
   line-height: 1.6;
-  color: ${({ disabled }) =>
-    disabled ? '#a0aec0' : '#475569'};
+  color: ${({ disabled }) => (disabled ? '#a0aec0' : '#475569')};
 `;
 
 const Footer = styled.div<{ disabled?: boolean }>`
   padding: 1rem 1.5rem;
-  border-top: 1px solid
-    ${({ disabled }) =>
-      disabled ? '#cbd5e1' : '#e2e8f0'};
+  border-top: 1px solid ${({ disabled }) => (disabled ? '#cbd5e1' : '#e2e8f0')};
 
   font-size: 0.9rem;
   font-weight: 500;
 
-  background-color: ${({ disabled }) =>
-    disabled ? '#edf2f7' : '#f8fafc'};
+  background-color: ${({ disabled }) => (disabled ? '#edf2f7' : '#f8fafc')};
 
-  color: ${({ disabled }) =>
-    disabled ? '#94a3b8' : '#64748b'};
+  color: ${({ disabled }) => (disabled ? '#94a3b8' : '#64748b')};
 `;
 
 const Card: React.FC<CardProps> = ({
@@ -102,22 +94,12 @@ const Card: React.FC<CardProps> = ({
   disabled = false,
   footerText = 'Footer',
 }) => (
-  <Wrapper
-    backgroundColor={backgroundColor}
-    color={color}
-    disabled={disabled}
-  >
-    <CardImage
-      src={imageSrc}
-      alt={imageAlt}
-      disabled={disabled}
-    />
+  <Wrapper backgroundColor={backgroundColor} color={color} disabled={disabled}>
+    <CardImage src={imageSrc} alt={imageAlt} disabled={disabled} />
 
     <Body>
       <Title disabled={disabled}>{title}</Title>
-      <Description disabled={disabled}>
-        {description}
-      </Description>
+      <Description disabled={disabled}>{description}</Description>
     </Body>
 
     <Footer disabled={disabled}>{footerText}</Footer>

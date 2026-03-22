@@ -11,9 +11,7 @@ const HeroWrapper = styled.div<HeroImageProps>`
     !disabled && src ? `url(${src})` : 'none'};
 
   background-color: ${({ backgroundColor, disabled }) =>
-    disabled
-      ? '#e2e8f0'
-      : backgroundColor || '#0f172a'};
+    disabled ? '#e2e8f0' : backgroundColor || '#0f172a'};
 
   background-size: cover;
   background-position: center;
@@ -30,11 +28,12 @@ const HeroWrapper = styled.div<HeroImageProps>`
   filter: ${({ disabled }) =>
     disabled ? 'grayscale(100%) brightness(0.9)' : 'none'};
 
-  transition: transform 0.4s ease, opacity 0.3s ease;
+  transition:
+    transform 0.4s ease,
+    opacity 0.3s ease;
 
   &:hover {
-    transform: ${({ disabled }) =>
-      disabled ? 'none' : 'scale(1.02)'};
+    transform: ${({ disabled }) => (disabled ? 'none' : 'scale(1.02)')};
   }
 
   @media (max-width: 600px) {

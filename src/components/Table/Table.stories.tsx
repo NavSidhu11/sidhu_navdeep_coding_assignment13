@@ -7,7 +7,7 @@ const meta: Meta<typeof Table> = {
   component: Table,
   argTypes: {
     backgroundColor: { control: 'color' },
-    color:    { control: 'color' },
+    color: { control: 'color' },
     disabled: { control: 'boolean' },
   },
 };
@@ -18,9 +18,15 @@ const SampleTable = (disabled: boolean) => (
   <Table disabled={disabled}>
     <TableHeader disabled={disabled}>
       <TableRow disabled={disabled}>
-        <TableCell isHeader disabled={disabled}>Name</TableCell>
-        <TableCell isHeader disabled={disabled}>Role</TableCell>
-        <TableCell isHeader disabled={disabled}>Department</TableCell>
+        <TableCell isHeader disabled={disabled}>
+          Name
+        </TableCell>
+        <TableCell isHeader disabled={disabled}>
+          Role
+        </TableCell>
+        <TableCell isHeader disabled={disabled}>
+          Department
+        </TableCell>
       </TableRow>
     </TableHeader>
     <tbody>
@@ -37,7 +43,9 @@ const SampleTable = (disabled: boolean) => (
     </tbody>
     <TableFooter disabled={disabled}>
       <TableRow disabled={disabled}>
-        <TableCell isHeader disabled={disabled}>Total</TableCell>
+        <TableCell isHeader disabled={disabled}>
+          Total
+        </TableCell>
         <TableCell disabled={disabled}>2 employees</TableCell>
         <TableCell disabled={disabled}>2 departments</TableCell>
       </TableRow>
@@ -45,5 +53,11 @@ const SampleTable = (disabled: boolean) => (
   </Table>
 );
 
-export const Default: Story  = { render: (args) => SampleTable(args.disabled || false), args: { disabled: false } };
-export const Disabled: Story = { render: () => SampleTable(true), args: { disabled: true } };
+export const Default: Story = {
+  render: (args) => SampleTable(args.disabled || false),
+  args: { disabled: false },
+};
+export const Disabled: Story = {
+  render: () => SampleTable(true),
+  args: { disabled: true },
+};

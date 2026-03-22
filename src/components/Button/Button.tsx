@@ -34,8 +34,8 @@ const StyledButton = styled.button<ButtonProps>`
     disabled
       ? '#cbd5e1'
       : backgroundColor
-      ? backgroundColor
-      : 'linear-gradient(135deg, #6366f1, #ec4899)'};
+        ? backgroundColor
+        : 'linear-gradient(135deg, #6366f1, #ec4899)'};
 
   color: ${({ color, disabled }) =>
     disabled ? '#9ca3af' : color || '#ffffff'};
@@ -43,9 +43,7 @@ const StyledButton = styled.button<ButtonProps>`
   opacity: ${({ disabled }) => (disabled ? 0.65 : 1)};
 
   box-shadow: ${({ disabled }) =>
-    disabled
-      ? 'none'
-      : '0 8px 20px rgba(99, 102, 241, 0.25)'};
+    disabled ? 'none' : '0 8px 20px rgba(99, 102, 241, 0.25)'};
 
   transition: all 0.25s ease;
 

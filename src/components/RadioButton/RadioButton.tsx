@@ -15,29 +15,21 @@ const Wrapper = styled.label<{ disabled?: boolean; backgroundColor?: string }>`
   font-weight: 500;
 
   background-color: ${({ backgroundColor, disabled }) =>
-    disabled
-      ? '#e2e8f0'
-      : backgroundColor || '#f8fafc'};
+    disabled ? '#e2e8f0' : backgroundColor || '#f8fafc'};
 
-  color: ${({ disabled }) =>
-    disabled ? '#94a3b8' : '#0f172a'};
+  color: ${({ disabled }) => (disabled ? '#94a3b8' : '#0f172a')};
 
-  cursor: ${({ disabled }) =>
-    disabled ? 'not-allowed' : 'pointer'};
+  cursor: ${({ disabled }) => (disabled ? 'not-allowed' : 'pointer')};
 
-  opacity: ${({ disabled }) =>
-    disabled ? 0.65 : 1};
+  opacity: ${({ disabled }) => (disabled ? 0.65 : 1)};
 
   box-shadow: ${({ disabled }) =>
-    disabled
-      ? 'none'
-      : '0 6px 18px rgba(99, 102, 241, 0.08)'};
+    disabled ? 'none' : '0 6px 18px rgba(99, 102, 241, 0.08)'};
 
   transition: all 0.25s ease;
 
   &:hover {
-    background-color: ${({ disabled }) =>
-      disabled ? '#e2e8f0' : '#eef2ff'};
+    background-color: ${({ disabled }) => (disabled ? '#e2e8f0' : '#eef2ff')};
   }
 
   @media (max-width: 600px) {

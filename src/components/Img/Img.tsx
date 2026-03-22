@@ -21,22 +21,18 @@ const StyledImg = styled.img<ImgProps>`
     disabled ? 'grayscale(100%) brightness(0.9)' : 'none'};
 
   box-shadow: ${({ disabled }) =>
-    disabled
-      ? 'none'
-      : '0 15px 35px rgba(0, 0, 0, 0.08)'};
+    disabled ? 'none' : '0 15px 35px rgba(0, 0, 0, 0.08)'};
 
-  transition: transform 0.35s ease,
-              box-shadow 0.35s ease,
-              filter 0.25s ease,
-              opacity 0.25s ease;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    filter 0.25s ease,
+    opacity 0.25s ease;
 
   &:hover {
-    transform: ${({ disabled }) =>
-      disabled ? 'none' : 'scale(1.04)'};
+    transform: ${({ disabled }) => (disabled ? 'none' : 'scale(1.04)')};
     box-shadow: ${({ disabled }) =>
-      disabled
-        ? 'none'
-        : '0 20px 45px rgba(0, 0, 0, 0.12)'};
+      disabled ? 'none' : '0 20px 45px rgba(0, 0, 0, 0.12)'};
   }
 `;
 

@@ -11,12 +11,16 @@ describe('HeroImage Component', () => {
   });
 
   test('wrapper has grey background-color when disabled', () => {
-    const { container } = render(<HeroImage title="Disabled" subtitle="Sub" disabled={true} />);
+    const { container } = render(
+      <HeroImage title="Disabled" subtitle="Sub" disabled={true} />,
+    );
     expect(container.firstChild).toHaveStyleRule('background-color', '#e2e8f0');
   });
 
   test('wrapper has not-allowed cursor when disabled', () => {
-    const { container } = render(<HeroImage title="Disabled" subtitle="Sub" disabled={true} />);
+    const { container } = render(
+      <HeroImage title="Disabled" subtitle="Sub" disabled={true} />,
+    );
     expect(container.firstChild).toHaveStyleRule('cursor', 'not-allowed');
   });
 });

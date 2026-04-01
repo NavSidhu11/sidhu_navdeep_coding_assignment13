@@ -10,4 +10,5 @@ export default {
   },
   moduleFileExtensions: ['ts', 'tsx', 'js', 'jsx'],
   testMatch: ['**/*.tests.tsx', '**/*.tests.ts'],
+  const x=1
 };

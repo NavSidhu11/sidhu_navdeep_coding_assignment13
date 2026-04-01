@@ -17,7 +17,6 @@ export default defineConfig([
   tseslint.configs.recommended,
   pluginReact.configs.flat.recommended,
 
-  // ✅ FIX FOR fileMock.js
   {
     files: ['src/__mocks__/*.js'],
     languageOptions: {
